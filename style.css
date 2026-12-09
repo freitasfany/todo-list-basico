@@ -229,8 +229,8 @@ nav a:hover {
   background-color: var(--roxo-claro);
 }
 
-/* "Todas" já aparece selecionado (depois o JavaScript troca) */
-nav li:first-child a {
+/* Filtro selecionado: o JavaScript coloca a classe "ativo" nele */
+nav a.ativo {
   background-color: var(--roxo-claro);
   color: var(--roxo-texto);
   font-weight: 600;
