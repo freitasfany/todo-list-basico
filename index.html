@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de afazeres</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Lista de afazeres</h1>
+    </header>
+
+    <main>
+
+    <!-- Adicionar tarefa -->
+    <section>
+      <h2>Nova tarefa</h2>
+      <form>
+        <label for="nova-tarefa">Tarefa:</label>
+        <input type="text" id="nova-tarefa" placeholder="O que você precisa fazer?">
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+
+    <!-- Filtro da lista -->
+      <nav>
+            <ul>
+                <li><a href="#">Todas</a></li>
+                <li><a href="#">Concluídos</a></li>
+                <li><a href="#">Pendentes</a></li>
+            </ul>
+        </nav>
+
+    <section>
+      <h2>Lista de tarefas</h2>
+      <ul id="lista-tarefas">
+        <section>
+        <li>
+            <label>
+                <input type="checkbox">
+                <span>Exemplo de tarefa 1</span>
+                <button class="excluir">Excluir</button>
+            </label>
+        </li>
+       <li>
+            <label>
+                <input type="checkbox">
+                <span>Exemplo de tarefa 2</span>
+                <button class="excluir">Excluir</button>
+            </label>
+        </li>
+      </ul>
+      </section>    
+    </main>
+
+    <footer>
+        <p>Feito por mim durante as férias</p>
+    </footer>   
+</body>
+</html>
